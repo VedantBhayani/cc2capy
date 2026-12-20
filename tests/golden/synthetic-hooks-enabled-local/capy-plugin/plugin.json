@@ -1,0 +1,10 @@
+{
+  "name": "cc2capy-synthetic-hooks-enabled-local",
+  "version": "1.0.0",
+  "description": "Claude Code hooks and permission rules from synthetic-hooks-enabled-local, converted by cc2capy.",
+  "extensions": {
+    "ai.capy": {
+      "hooks": "./hooks.ts"
+    }
+  }
+}

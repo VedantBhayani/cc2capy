@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./.env.*)"],
+    "ask": ["Bash(git push *)"]
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": ".venv/Scripts/python.exe tools/stop_hook.py" }
+        ]
+      }
+    ]
+  }
+}

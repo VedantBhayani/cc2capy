@@ -1,0 +1,5 @@
+{
+  "default_cap_usd": 10,
+  "approve_pct": 50,
+  "max_approvals": 2
+}

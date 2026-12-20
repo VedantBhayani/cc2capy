@@ -1,0 +1,20 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "python \"${CLAUDE_PROJECT_DIR}/../../bin/spend-stop\" statusline",
+    "refreshInterval": 1
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"${CLAUDE_PROJECT_DIR}/../../bin/spend-stop\" hook"
+          }
+        ]
+      }
+    ]
+  }
+}

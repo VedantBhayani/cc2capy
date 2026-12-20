@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cc2capy"
+version = "0.1.0"
+description = "Migrate a Claude Code project setup to Capy, with a report of every item."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+cc2capy = "cc2capy.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cc2capy*"]
+
+[tool.setuptools.package-data]
+cc2capy = ["templates/*.ts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

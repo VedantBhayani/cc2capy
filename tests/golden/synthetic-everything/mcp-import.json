@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "docs": {
+      "type": "http",
+      "url": "https://docs.example.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${DOCS_AUTHORIZATION}"
+      }
+    },
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_TOKEN}"
+      }
+    },
+    "db": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@example/db-mcp",
+        "--api-key=${DB_API_KEY_VALUE}",
+        "--readonly"
+      ],
+      "env": {
+        "DB_PASSWORD": "${DB_PASSWORD}",
+        "DB_HOST": "localhost",
+        "API_KEY": "${DB_API_KEY:-none}",
+        "DATABASE_URL": "${DB_DATABASE_URL}"
+      }
+    }
+  }
+}

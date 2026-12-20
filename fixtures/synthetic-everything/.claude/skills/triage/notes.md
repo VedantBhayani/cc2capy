@@ -1,0 +1,1 @@
+- Triage means: label, assign, one sentence of scope.

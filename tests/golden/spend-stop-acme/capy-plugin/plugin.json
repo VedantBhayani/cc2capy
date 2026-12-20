@@ -1,0 +1,10 @@
+{
+  "name": "cc2capy-acme",
+  "version": "1.0.0",
+  "description": "Claude Code hooks and permission rules from acme, converted by cc2capy.",
+  "extensions": {
+    "ai.capy": {
+      "hooks": "./hooks.ts"
+    }
+  }
+}
