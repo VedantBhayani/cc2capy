@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls *)"
+    ],
+    "deny": [
+      "Bash(sudo *)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo after-compact",
+            "shell": "powershell"
+          }
+        ]
+      }
+    ]
+  }
+}

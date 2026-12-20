@@ -32,6 +32,8 @@ const exec = (command, args = [], opts = {}) =>
     };
     child.on("error", (err) => { stderr += String(err && err.message ? err.message : err); finish(127); });
     child.on("close", (code) => finish(code));
+    // A hook may exit without reading its input; that is not an error.
+    child.stdin.on("error", () => {});
     if (typeof opts.input === "string") child.stdin.write(opts.input);
     child.stdin.end();
   });

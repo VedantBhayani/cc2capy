@@ -1,0 +1,15 @@
+{
+  "disableAllHooks": false,
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo local hook"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "disableAllHooks": true,
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo local hook"
+          }
+        ]
+      }
+    ]
+  }
+}

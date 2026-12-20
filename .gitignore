@@ -3,3 +3,6 @@ __pycache__/
 .venv/
 .pytest_cache/
 *.pyc
+
+# Fixtures are Claude Code setups on purpose; keep files a global gitignore would drop.
+!fixtures/**/.claude/settings.local.json
